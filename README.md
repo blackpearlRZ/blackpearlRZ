@@ -33,9 +33,8 @@
 <img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" />
 <img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
 <img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" />
-<img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original-wordmark.svg" />
+<img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aarch64/aarch64-original-wordmark.svg" />
 <img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original-wordmark.svg" />
-<img height="70rem" width='70rem' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" />
 </div>
 
 ## ⚙️ &nbsp;GitHub Analytics
