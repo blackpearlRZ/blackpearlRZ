@@ -42,13 +42,6 @@
 
 ### 📊 GitHub Stats:
 
-<div align="center">
-  <img width="40%" alt="Shaimae's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true&theme=radical" />
-  &nbsp;&nbsp;&nbsp;
-  <img width="25%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blackpearlRZ&layout=compact&theme=radical" />
-</div>
-
----
 <p align="center">
   <a href="https://github.com/blackpearlRZ">
     <img height="180em" src="https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true&count_private=true&bg_color=000000&title_color=FFFFFF&text_color=888888&icon_color=0070F3&border_color=333333&hide_border=false&ring_color=0070F3" alt="Al Siam's Stats" />
