@@ -5,9 +5,8 @@
 ## ABOUT ME
    <b>Hi, I’m Chaimae, a software engineering graduate. I completed my studies at ALX Africa, powered by Holberton School, and at ISTA Hay Riad, where I gained hands-on experience building projects and solving real-world problems. I’m passionate about learning, creating, and contributing to meaningful projects, always aiming to grow as a developer and make an impact.🚀</b>
 
-<div align=center>
-  [![trophy](https://github-profile-trophy.vercel.app/?username=blackpearlRZ&theme=onedark)](https://github.com/blackpearlRZ/github-profile-trophy)
-</div>
+[![trophy](https://github-profile-trophy.vercel.app/?username=blackpearlRZ&theme=onedark)](https://github.com/blackpearlRZ/github-profile-trophy)
+
 
 ## 🛠 &nbsp;Tech Stack
 <div display='flex'>
