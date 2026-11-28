@@ -56,7 +56,7 @@
 <div align="center">
   <img width="47%" alt="Shaimae's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true&theme=radical" />
   &nbsp;&nbsp;&nbsp;
-  <img width="47%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blackpearlRZ&layout=compact&theme=radical" />
+  <img width="15%" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blackpearlRZ&layout=compact&theme=radical" />
 </div>
 
 ---
