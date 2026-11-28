@@ -50,3 +50,12 @@
 	<img alt="blackpearlRZ's followers" src="https://img.shields.io/github/followers/blackpearlRZ?color=blueviolet" />
 	<img alt="blackpearlRZ's stars" src="https://img.shields.io/github/stars/blackpearlRZ?color=blueviolet" />
 </p>
+
+### 📊 GitHub Stats:
+
+![Shaimae's GitHub Stats](https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=blackpearlRZ&layout=compact&theme=radical)
+
+---
+
