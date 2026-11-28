@@ -53,7 +53,7 @@
 
 ### 📊 GitHub Stats:
 
-<div align="center">
+<div align="center" gap="10px">
   <img height="180" alt="Shaimae's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true&theme=radical" />
   <img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=blackpearlRZ&layout=compact&theme=radical" />
 </div>
