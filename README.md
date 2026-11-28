@@ -53,7 +53,7 @@
 
 ### 📊 GitHub Stats:
 
-![Shaimae's GitHub Stats](https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true&theme=radical)
+![Shaimae's GitHub Stats](https://github-readme-stats.vercel.app/api?username=blackpearlRZ&show_icons=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=blackpearlRZ&layout=compact&theme=radical)
 
